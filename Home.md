@@ -1,5 +1,5 @@
-1. [Welcome to the Break Bread wiki!](#Welcome to Break Bread)
-2. [Dining at Sovi](#Dining at Sovi)
+1. [Welcome to the Break Bread wiki!](#Welcome)
+2. [Dining at Sovi](#Dining)
 3. Goals of the project
 4. Ruby on rails
 
