@@ -13,5 +13,4 @@ Dining at sovi typically feels like an experience that was manufactured without 
 We, at Break Bread, strive to break that monotony and facilitate an environment that would be most enjoyable for the patrons of sovi and constructive for the staff behind the scene.
 
 # Ruby on rails
-This project is written in rails v5.2.2, ruby v2.4.1, and bootstrap v4.2.1
-Please see the [gemfile]() for more dependancies```
+This project is written in rails v5.2.2, ruby v2.4.1, and bootstrap v4.2.1. Please see the [gemfile](https://github.com/alexpoloniewicz/Group11--itsc3155TermProject/blob/master/Gemfile) for more dependancies
