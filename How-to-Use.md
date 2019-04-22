@@ -8,7 +8,10 @@
 breakbread.com
 
 # Student:
+Click on the "Review" button and fill out the form on the next page. Then you will click submit. You, as a student, are limited to one review per food item per day.
 
 # Sovi Manager:
+Either click this login link in the nav bar or click the login button at the bottom of the home page. On the login page, enter the credentials you have been given by the Break Bread &copy; team, then submit. After a successful login, you will be redirected to the dashboard where you can view review sample data in a graphical format.   
 
 ### (further)
+You may also navigate to the "add foods" link in order to update the list of items currently served at sovi.
