@@ -19,3 +19,4 @@ Either click the login link in the nav bar or click the login button at the bott
 
 ### (further)
 You may also navigate to the "add foods" link in order to update the list of items currently served at Sovi.
+![](https://github.com/alexpoloniewicz/Group11--itsc3155TermProject/blob/master/Screenshot%20from%202019-04-24%2015-20-09.png)
