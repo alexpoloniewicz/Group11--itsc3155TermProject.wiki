@@ -1,4 +1,4 @@
-# How to use
+# Steps
 1. [Navigate to home URL](#Navigate-to-home-URL)
 2. * [Student:](#Student) 
    * [Sovi Manager:](#Sovi-Manager)
